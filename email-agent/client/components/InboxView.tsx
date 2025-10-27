@@ -148,7 +148,6 @@ export function InboxView({ emails, onEmailSelect, selectedEmailId }: InboxViewP
             )}
           </div>
         </div>
-      </div>
 
       {/* Footer */}
       <div className="px-4 py-2 border-t border-gray-200 bg-gray-50">
